@@ -1,0 +1,11 @@
+# Build artifacts
+src/*.o
+metro_planner
+
+# IDE files
+.vscode/
+.idea/
+*.user
+
+# macOS
+.DS_Store
